@@ -1,0 +1,76 @@
+{
+  "experiment_name": "cifar10_search",
+  "config": {
+    "project_name": "crewai_nas",
+    "experiment_name": "cifar10_search",
+    "output_dir": "./outputs",
+    "device": "cuda",
+    "random_seed": 42,
+    "iterations": 5,
+    "population_size": 10,
+    "dataset": "DatasetConfig(name='cifar10', batch_size=128, num_workers=2, download=True, data_root='./data')",
+    "training": "TrainingConfig(epochs=5, learning_rate=0.001, weight_decay=0.0001, early_stopping_patience=3, quick_eval_batches=50, quick_val_batches=20)",
+    "search": "SearchConfig(min_layers=2, max_layers=6, conv_channels=[32, 64, 128, 256, 512], kernel_sizes=[3, 5, 7], max_params=10000000, max_flops=1000000000.0)",
+    "config": "NASConfig(project_name='crewai_nas', experiment_name='my_cifar10_search', output_dir='./outputs', device='cuda', random_seed=42, iterations=5, population_size=10, dataset=DatasetConfig(name='cifar10', batch_size=128, num_workers=2, download=True, data_root='./data'), training=TrainingConfig(epochs=5, learning_rate=0.001, weight_decay=0.0001, early_stopping_patience=3, quick_eval_batches=50, quick_val_batches=20), search=SearchConfig(min_layers=2, max_layers=6, conv_channels=[32, 64, 128, 256, 512], kernel_sizes=[3, 5, 7], max_params=10000000, max_flops=1000000000.0))"
+  },
+  "iterations": [
+    {
+      "iteration": 0,
+      "timestamp": 1757487531.4861777,
+      "crew_results": {
+        "error": "litellm.AuthenticationError: AuthenticationError: OpenAIException - The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable",
+        "evaluations": []
+      },
+      "architectures_evaluated": 0,
+      "best_accuracy": 0
+    },
+    {
+      "iteration": 1,
+      "timestamp": 1757487531.699583,
+      "crew_results": {
+        "error": "litellm.AuthenticationError: AuthenticationError: OpenAIException - The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable",
+        "evaluations": []
+      },
+      "architectures_evaluated": 0,
+      "best_accuracy": 0
+    },
+    {
+      "iteration": 2,
+      "timestamp": 1757487531.8602958,
+      "crew_results": {
+        "error": "litellm.AuthenticationError: AuthenticationError: OpenAIException - The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable",
+        "evaluations": []
+      },
+      "architectures_evaluated": 0,
+      "best_accuracy": 0
+    },
+    {
+      "iteration": 3,
+      "timestamp": 1757487532.0671105,
+      "crew_results": {
+        "error": "litellm.AuthenticationError: AuthenticationError: OpenAIException - The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable",
+        "evaluations": []
+      },
+      "architectures_evaluated": 0,
+      "best_accuracy": 0
+    },
+    {
+      "iteration": 4,
+      "timestamp": 1757487532.2655878,
+      "crew_results": {
+        "error": "litellm.AuthenticationError: AuthenticationError: OpenAIException - The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable",
+        "evaluations": []
+      },
+      "architectures_evaluated": 0,
+      "best_accuracy": 0
+    }
+  ],
+  "best_architectures": [],
+  "summary": {
+    "total_iterations": 5,
+    "total_architectures_evaluated": 0,
+    "best_accuracy_achieved": 0,
+    "best_architecture_count": 0,
+    "search_space_coverage": 0.0
+  }
+}
